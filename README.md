@@ -1,5 +1,7 @@
 # Sasan M
 
+![Written Geek Help Delivered](story-geek-help.png)
+
 **Written Geek Help Delivered**
 
 I help people solve practical tech problems in clear, written steps — crypto support, data and research, Excel and Adobe workflows, Windows and smartphone troubleshooting, and AI-assisted programming.
