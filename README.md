@@ -54,3 +54,26 @@ I fix practical tech problems in **clear, written, step-by-step instructions** �
 ## 🆕 New: Crypto Support Desk PWA
 
 **[Crypto Support Desk / Geek Help PWA](https://github.com/sasanm4/ai-assisted-automation/tree/main/crypto-support-desk)** — offline-capable dashboard with tickets, macros, safety checklist, address checker, and localStorage. Expanded **[Geek Help Android App](https://github.com/sasanm4/android-adb-toolkit/tree/main/geek-help-app)** now has checklist/templates screens too.
+
+
+## 🟣🔴🟡 Freelance Showcase App
+
+**Live showcase:** https://sasanm4.github.io/  
+**Description repo:** https://github.com/sasanm4/freelance-showcase-app  
+**Contact:** https://www.remote3.co/p/sasan-m · https://github.com/sasanm4
+
+A purple / red / yellow, mobile-first showcase of my services and tools: IT and customer support, Windows/Android troubleshooting, Python and Excel automation, web tools/PWAs, and research work. Featured tools include **Resume Builder** (ATS-friendly sections, role keywords and project bullets), **Support Ticket Analyzer** (https://github.com/sasanm4/support-ticket-analyzer), **Competitor / Research Matrix** (https://github.com/sasanm4/research-matrix), Windows Diagnostics, Android ADB Toolkit, Excel Data Cleanup, Crypto Support Desk and AI-Assisted Automation.
+
+- **Features:** service cards, direct Remote3/GitHub links, no build step, no tracking scripts, clear labels for live demos vs description-only projects.
+- **Tests:** manual link checks for every repository and Remote3; mobile-width layout and contrast check; content check that no client data, passwords or tokens are published.
+- **Limitations:** public examples are synthetic demonstrations, not client work or testimonials; availability and scope are confirmed before any engagement.
+
+## 🌐 NDS v2 — Network Diagnostics Suite
+
+**Description:** https://github.com/sasanm4/nds-v2
+
+NDS v2 is a structured network-diagnostics showcase for remote support: adapter/link state, gateway reachability, DNS, internet path (ping/traceroute-style summary), HTTPS service reachability, and a timestamped Markdown report separating *observed*, *likely cause* and *next step* for ticket escalation.
+
+- **Features:** guided checklist (adapter → gateway → DNS → internet → service), plain-language findings beside raw values, synthetic/sample mode, copy/export-friendly report, and redaction reminders for public IPs, hostnames and SSIDs.
+- **Tests:** offline adapter, gateway unreachable, DNS failure with IP reachable, captive-portal/proxy warning, healthy-network pass, and exported-report completeness.
+- **Limitations:** diagnostics show likelihoods, not proof of ISP/router/server faults; VPNs, proxies and firewalls can change results; the public repo is a description/showcase, not a signed installer — never share passwords, tokens or private hostnames in public reports.
