@@ -49,3 +49,8 @@ I fix practical tech problems in **clear, written, step-by-step instructions** �
 **[remote3.co/p/sasan-m](https://www.remote3.co/p/sasan-m)** · 📍 Iran · Remote, written-first
 
 *Send the problem. Get the fix — in writing.*
+
+
+## 🆕 New: Crypto Support Desk PWA
+
+**[Crypto Support Desk / Geek Help PWA](https://github.com/sasanm4/ai-assisted-automation/tree/main/crypto-support-desk)** — offline-capable dashboard with tickets, macros, safety checklist, address checker, and localStorage. Expanded **[Geek Help Android App](https://github.com/sasanm4/android-adb-toolkit/tree/main/geek-help-app)** now has checklist/templates screens too.
