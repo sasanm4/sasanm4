@@ -16,10 +16,17 @@ I help people solve practical tech problems in clear, written steps — crypto s
 
 ## Portfolio
 
-- [excel-data-cleanup](https://github.com/sasanm4/excel-data-cleanup) — repeatable spreadsheet/CSV cleanup, including a simple Python duplicate remover.
+- [python-utilities](https://github.com/sasanm4/python-utilities) — dependency-free text/file/date utilities with tests.
+- [excel-data-cleanup](https://github.com/sasanm4/excel-data-cleanup) — CSV/Excel cleanup, profiler, sample data, and tests.
+- [support-ticket-analyzer](https://github.com/sasanm4/support-ticket-analyzer) — ticket CSV summaries, aging, and response times (sample data).
 - [crypto-support-playbook](https://github.com/sasanm4/crypto-support-playbook) — safe, written-first crypto support checklists.
+- [windows-diagnostics](https://github.com/sasanm4/windows-diagnostics) — read-only PowerShell system/network diagnostics.
+- [android-adb-toolkit](https://github.com/sasanm4/android-adb-toolkit) — read-only ADB device-info scripts and checklist.
 - [windows-smartphone-troubleshooting](https://github.com/sasanm4/windows-smartphone-troubleshooting) — structured troubleshooting guides.
-- [ai-assisted-automation](https://github.com/sasanm4/ai-assisted-automation) — practical AI-assisted scripts and workflows.
+- [research-matrix-generator](https://github.com/sasanm4/research-matrix-generator) — source comparison matrix with credibility scoring.
+- [ai-assisted-automation](https://github.com/sasanm4/ai-assisted-automation) — AI-assisted workflows, including an [invoice/report generator](https://github.com/sasanm4/ai-assisted-automation/tree/main/invoice-report-generator).
+
+Sample data in these repos is synthetic and labeled as such — no fake client work.
 
 ## How I work
 
